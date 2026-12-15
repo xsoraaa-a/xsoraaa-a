@@ -1,0 +1,41 @@
+name: Refresh profile
+on:
+  push:
+    branches: [main]
+    paths: ['profile.py', '.github/workflows/profile.yml']
+  schedule:
+    - cron: '23 18 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: profile-refresh
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read public GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='{
+            user(login:"xsoraaa-a") {
+              contributionsCollection {
+                contributionCalendar {
+                  totalContributions
+                  weeks { contributionDays { contributionCount date } }
+                }
+              }
+              repositories(first:100, privacy:PUBLIC, isFork:false, ownerAffiliations:[OWNER], orderBy:{field:PUSHED_AT,direction:DESC}) {
+                totalCount
+                nodes { primaryLanguage { name } }
+              }
+            }
+          }' | python3 profile.py
+      - name: Save activity when changed
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/activity.svg README.md
+          git diff --cached --quiet || (git commit -m 'Refresh profile activity' && git push)
