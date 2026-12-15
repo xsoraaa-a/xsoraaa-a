@@ -37,7 +37,7 @@ My experience also covers cloud computing, IT security, artificial intelligence 
 
 ## 🛡️ Enterprise Security
 
-**Trellix · 4 years in data loss prevention**
+**Trellix · 4 years in data loss prevention through 2026**
 
 - **Data protection** — DLP Endpoint, DLP Network Monitor, DLP Network Prevent, DLP Discover and Device Control.
 - **Endpoint security and management** — ePolicy Orchestrator (ePO), Drive Encryption, Endpoint Security (ENS) and Endpoint Detection & Response (EDR).
