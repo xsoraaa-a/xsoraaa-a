@@ -35,12 +35,20 @@ My experience also covers cloud computing, IT security, artificial intelligence 
 | **Networking & security** | MikroTik, Cisco, Fortinet |
 | **Virtualization** | VMware, Proxmox |
 
-## 🛡️ Security Experience
+## 🛡️ Enterprise Security
 
-| Focus | Product | Experience |
-| --- | --- | ---: |
-| Data loss prevention | **Trellix DLP** | 4 years |
-| Endpoint protection | **Trend Micro Antivirus** | 4 years |
+**Trellix · 4 years in data loss prevention**
+
+- **Data protection** — DLP Endpoint, DLP Network Monitor, DLP Network Prevent, DLP Discover and Device Control.
+- **Endpoint security and management** — ePolicy Orchestrator (ePO), Drive Encryption, Endpoint Security (ENS) and Endpoint Detection & Response (EDR).
+
+**Trend Micro · 4 years in antivirus, ending in 2021**
+
+My Trend Micro experience covers products and features available through 2021.
+
+- **Endpoint protection and management** — OfficeScan, Apex One, Apex Central and Data Loss Prevention (DLP).
+- **Server, cloud and email security** — Deep Security, Cloud One and Email Security.
+- **Detection and response** — Deep Discovery Inspector and Trend Micro Vision One (XDR).
 
 ## 📊 GitHub Activity
 
