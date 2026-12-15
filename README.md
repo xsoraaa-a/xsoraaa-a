@@ -2,7 +2,8 @@
   <img width="100%" src="./assets/header.svg" alt="XSORAAA — Teralab · Software Engineer &amp; Game Developer" />
 </p>
 
-<p align="center">I build ERP software at Teralab and design competitive Roblox games at Teralab Studio.</p>
+<p align="center">I build ERP software at Teralab and design competitive Roblox games at Teralab Studio.<br/>
+My experience also covers cloud computing, IT security, artificial intelligence and automation.</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=xsoraaa-a&amp;label=PROFILE+VIEWS&amp;color=087BA3&amp;style=for-the-badge" alt="Profile views" />
@@ -19,12 +20,20 @@
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, Python, Luau, SQL |
+| **Languages** | TypeScript, JavaScript, Python, C#, C++, PHP, VB.NET, Luau, SQL |
 | **Frontend** | HTML, React, Next.js, Tailwind CSS |
 | **Backend & platforms** | Node.js, .NET, Prisma |
-| **Databases** | PostgreSQL, SQLite |
+| **Databases** | PostgreSQL, MySQL, Microsoft SQL Server, SQLite |
 | **Game development** | Roblox Studio, Blender |
 | **DevOps** | Docker, Git, GitHub Actions |
+
+## 🖥️ IT Infrastructure & Networking
+
+| Area | Technologies |
+| --- | --- |
+| **Servers & identity** | Windows Server, Active Directory |
+| **Networking & security** | MikroTik, Cisco, Fortinet |
+| **Virtualization** | VMware, Proxmox |
 
 ## 🛡️ Security Experience
 
