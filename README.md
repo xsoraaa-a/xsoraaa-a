@@ -13,8 +13,18 @@
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=lua,robloxstudio,blender,postgres,sqlite,docker,git,github&amp;perline=8" alt="Lua, Roblox Studio, Blender, PostgreSQL, SQLite, Docker, Git and GitHub" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,nodejs,prisma&amp;perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Node.js and Prisma" /><br/>
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,robloxstudio,blender,docker,git,github,githubactions&amp;perline=8" alt="PostgreSQL, SQLite, Roblox Studio, Blender, Docker, Git, GitHub and GitHub Actions" />
 </p>
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | TypeScript, JavaScript, Python, Luau, SQL |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Backend** | Node.js, Prisma |
+| **Databases** | PostgreSQL, SQLite |
+| **Game development** | Roblox Studio, Blender |
+| **DevOps** | Docker, Git, GitHub Actions |
 
 ## 📊 GitHub Activity
 
