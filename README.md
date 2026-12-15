@@ -13,18 +13,25 @@
 ## 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,nodejs,prisma&amp;perline=8" alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind CSS, Node.js and Prisma" /><br/>
-  <img src="https://skillicons.dev/icons?i=postgres,sqlite,robloxstudio,blender,docker,git,github,githubactions&amp;perline=8" alt="PostgreSQL, SQLite, Roblox Studio, Blender, Docker, Git, GitHub and GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,html,react,nextjs,tailwind,nodejs,dotnet&amp;perline=9" alt="TypeScript, JavaScript, Python, HTML, React, Next.js, Tailwind CSS, Node.js and .NET" /><br/>
+  <img src="https://skillicons.dev/icons?i=prisma,postgres,sqlite,robloxstudio,blender,docker,git,github,githubactions&amp;perline=9" alt="Prisma, PostgreSQL, SQLite, Roblox Studio, Blender, Docker, Git, GitHub and GitHub Actions" />
 </p>
 
 | Area | Technologies |
 | --- | --- |
 | **Languages** | TypeScript, JavaScript, Python, Luau, SQL |
-| **Frontend** | React, Next.js, Tailwind CSS |
-| **Backend** | Node.js, Prisma |
+| **Frontend** | HTML, React, Next.js, Tailwind CSS |
+| **Backend & platforms** | Node.js, .NET, Prisma |
 | **Databases** | PostgreSQL, SQLite |
 | **Game development** | Roblox Studio, Blender |
 | **DevOps** | Docker, Git, GitHub Actions |
+
+## 🛡️ Security Experience
+
+| Focus | Product | Experience |
+| --- | --- | ---: |
+| Data loss prevention | **Trellix DLP** | 4 years |
+| Endpoint protection | **Trend Micro Antivirus** | 4 years |
 
 ## 📊 GitHub Activity
 
