@@ -19,12 +19,5 @@
 ## 📊 GitHub Activity
 
 <!-- activity:start -->
-
-<p align="center">
-  <img width="53%" src="https://github-readme-stats.vercel.app/api?username=xsoraaa-a&amp;show_icons=true&amp;theme=tokyonight" alt="GitHub stats" />
-  <img width="44%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xsoraaa-a&amp;layout=compact&amp;theme=tokyonight" alt="Top languages" />
-</p>
-<p align="center">
-  <img width="60%" src="https://streak-stats.demolab.com?user=xsoraaa-a&amp;theme=tokyonight" alt="Contribution streak" />
-</p>
+![GitHub contributions, streaks and languages](./assets/activity.svg)
 <!-- activity:end -->
