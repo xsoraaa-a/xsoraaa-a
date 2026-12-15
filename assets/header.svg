@@ -13,7 +13,7 @@
 <path d="M500 201L626 113 684 147 718 126 799 164 897 84 960 119V200H500" fill="#272559" stroke="#9675fc" stroke-width="2"/>
 <path d="M422 219L589 150 672 184 782 127 832 157 960 111V202Q960 220 942 220Z" fill="#0c1631"/>
 <path d="M422 219L589 150 672 184 782 127 832 157 960 111" fill="none" stroke="#53d5fc" stroke-width="2"/>
-<g font-family="monospace" font-weight="bold"><text x="49" y="53" font-size="17" letter-spacing="4" fill="#62e7ff">TERALAB / ANDRI</text>
+<g font-family="monospace" font-weight="bold"><text x="49" y="53" font-size="17" letter-spacing="4" fill="#62e7ff">TERALAB</text>
 <text x="44" y="132" font-size="80" letter-spacing="3" fill="#f5faff">XSORAAA</text>
 <rect class="cursor" x="410" y="124" width="40" height="8" fill="#60ecff"/>
 <text x="49" y="177" font-size="20" fill="#ccdafa">Software Engineer · Game Developer</text></g></svg>

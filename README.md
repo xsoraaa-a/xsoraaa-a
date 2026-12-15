@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/header.svg" alt="XSORAAA — Andri at Teralab · Software Engineer &amp; Game Developer" />
+  <img width="100%" src="./assets/header.svg" alt="XSORAAA — Teralab · Software Engineer &amp; Game Developer" />
 </p>
 
 <p align="center">I build ERP software at Teralab and design competitive Roblox games at Teralab Studio.</p>

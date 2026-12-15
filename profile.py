@@ -30,7 +30,7 @@ for i, (label, value) in enumerate([
     svg.append(f'<text x="{x}" y="37">{label}</text><text class="value" x="{x}" y="78">{value}</text>')
 top = '   ·   '.join(escape(name) for name, _ in languages.most_common(4))
 if top:
-    svg.append(f'<text x="32" y="115">Top languages by repo   /   {top}</text>')
+    svg.append(f'<text x="32" y="115">Primary languages · public repos only   /   {top}</text>')
 points = []
 peak = max(1, max(counts))
 for row in range(7):
