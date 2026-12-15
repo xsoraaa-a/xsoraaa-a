@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">I build ERP software at Teralab and design competitive Roblox games at Teralab Studio.<br/>
-My experience also covers cloud computing, IT security, artificial intelligence and automation.</p>
+I also work with enterprise security, cloud infrastructure, AI and automation.</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=xsoraaa-a&amp;label=PROFILE+VIEWS&amp;color=087BA3&amp;style=for-the-badge" alt="Profile views" />
@@ -11,7 +11,7 @@ My experience also covers cloud computing, IT security, artificial intelligence 
   <a href="https://github.com/xsoraaa-a?tab=stars"><img src="https://img.shields.io/badge/Stars-7144C5?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Starred repositories" /></a>
 </p>
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Software & Game Development
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,py,html,react,nextjs,tailwind,nodejs,dotnet&amp;perline=9" alt="TypeScript, JavaScript, Python, HTML, React, Next.js, Tailwind CSS, Node.js and .NET" /><br/>
@@ -24,7 +24,9 @@ My experience also covers cloud computing, IT security, artificial intelligence 
 | **Frontend** | HTML, React, Next.js, Tailwind CSS |
 | **Backend & platforms** | Node.js, .NET, Prisma |
 | **Databases** | PostgreSQL, MySQL, Microsoft SQL Server, SQLite |
-| **Game development** | Roblox Studio, Blender |
+| **Application development** | ERP systems, web applications, trading tools |
+| **AI & automation** | Artificial intelligence, workflow automation, Python scripting |
+| **Game development** | Roblox Studio, Luau, Blender, competitive game design |
 | **DevOps** | Docker, Git, GitHub Actions |
 
 ## 🖥️ IT Infrastructure & Networking
@@ -33,22 +35,37 @@ My experience also covers cloud computing, IT security, artificial intelligence 
 | --- | --- |
 | **Servers & identity** | Windows Server, Active Directory |
 | **Networking & security** | MikroTik, Cisco, Fortinet |
-| **Virtualization** | VMware, Proxmox |
+| **Cloud & virtualization** | Cloud computing, VMware, Proxmox |
 
 ## 🛡️ Enterprise Security
 
-**Trellix · 4 years in data loss prevention through 2026**
+### Data Loss Prevention (DLP)
 
-- **Data protection** — DLP Endpoint, DLP Network Monitor, DLP Network Prevent, DLP Discover and Device Control.
-- **Endpoint security and management** — ePolicy Orchestrator (ePO), Drive Encryption, Endpoint Security (ENS) and Endpoint Detection & Response (EDR).
+| Area | Skills |
+| --- | --- |
+| **Data protection** | Endpoint DLP, network DLP (NDLP), data at rest, in motion and in use |
+| **Discovery & classification** | Sensitive data discovery, content classification, document fingerprinting, regular expressions (Regex), optical character recognition (OCR) |
+| **Device & application controls** | USB and removable media, email, web, clipboard, printing and screen capture protection |
+| **Policy & incident management** | Policy administration, exceptions, incident review, evidence management, false positive analysis and compliance reporting |
 
-**Trend Micro · 4 years in antivirus, ending in 2021**
+### Trellix
 
-My Trend Micro experience covers products and features available through 2021.
+| Area | Products |
+| --- | --- |
+| **Endpoint & data discovery** | DLP Endpoint Complete, Device Control, DLP Discover |
+| **Network DLP** | DLP Network Monitor, DLP Network Prevent |
+| **Endpoint security** | Endpoint Security (ENS), Endpoint Detection & Response (EDR), Drive Encryption |
+| **Centralized management** | ePolicy Orchestrator (ePO) |
 
-- **Endpoint protection and management** — OfficeScan, Apex One, Apex Central and Data Loss Prevention (DLP).
-- **Server, cloud and email security** — Deep Security, Cloud One and Email Security.
-- **Detection and response** — Deep Discovery Inspector and Trend Micro Vision One (XDR).
+### Trend Micro
+
+| Area | Products & skills |
+| --- | --- |
+| **Endpoint protection** | OfficeScan, Apex One, enterprise antivirus, anti-malware, behavior monitoring and ransomware protection |
+| **Administration** | Apex Central, agent deployment, scan policies, pattern and engine updates, quarantine and reporting |
+| **Data & application controls** | Data Loss Prevention (DLP), Device Control, Application Control, Web Reputation |
+| **Server, cloud & email** | Deep Security, Cloud One, Email Security |
+| **Detection & response** | Deep Discovery Inspector, Trend Micro Vision One (XDR) |
 
 ## 📊 GitHub Activity
 
