@@ -2,11 +2,11 @@
 <rect width="960" height="320" rx="16" fill="#0e1931"/>
 <style>text{font:18px sans-serif;fill:#b5c9ee}.value{font:bold 34px monospace;fill:#66e1ff}
 @media(prefers-reduced-motion:reduce){.snake{display:none}}</style>
-<text x="32" y="37">Contributions</text><text class="value" x="32" y="78">1749</text>
+<text x="32" y="37">Contributions</text><text class="value" x="32" y="78">1750</text>
 <text x="264" y="37">Current streak</text><text class="value" x="264" y="78">1d</text>
 <text x="496" y="37">Best in period</text><text class="value" x="496" y="78">13d</text>
 <text x="728" y="37">Public non-forks</text><text class="value" x="728" y="78">1</text>
-<text x="32" y="115">Top languages by repo   /   Python</text>
+<text x="32" y="115">Primary languages · public repos only   /   Python</text>
 <rect x="32" y="141" width="14" height="14" rx="3" fill="#223354"/>
 <rect x="49" y="141" width="14" height="14" rx="3" fill="#223354"/>
 <rect x="66" y="141" width="14" height="14" rx="3" fill="#223354"/>
